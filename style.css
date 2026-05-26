@@ -1,0 +1,111 @@
+body {
+  background-color: #0f0f0f;
+  color: white;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+}
+h1{
+    font-size: 42px;
+    color: #e74c3c;
+    text-transform: uppercase;
+}
+
+p {
+    font-size: 18px;
+    color: #aaaaaa;
+}
+nav{
+    display: flex;
+    gap: 24px;
+    padding: 20px;
+    background-color: #111111;
+}
+nav span{
+    color: white;
+    cursor: pointer;
+}
+
+.hero {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.btn{
+    margin-top: 24px;
+    padding: 14px 32px;
+    background-color: #e74c3c;
+    color: white;
+     text-decoration: none;
+     border-radius: 8px;
+     font-size: 16px;
+     font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #801d10;
+}
+
+.projetos {
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.projetos h2 {
+  font-size: 32px;
+  color: #e74c3c;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+}
+
+.card {
+  background-color: #111111;
+  padding: 32px;
+  border-radius: 12px;
+  width: 280px;
+  border: 1px solid #333333;
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: white;
+}
+
+.card p {
+  margin-bottom: 24px;
+}
+
+footer{
+    background-color: #111111;
+    padding: 32px;
+    text-align: center;
+    border-top: 1px solid #333333;
+    display: flex;
+  justify-content: space-between;
+  align-items: center;
+    
+  
+}
+
+.social{
+    display: flex;
+    gap: 16px;
+}
+
+.social a {
+    color: #e74c3c;
+    text-decoration: none;
+
+}
+
+.social a:hover{
+    color: white;
+}
